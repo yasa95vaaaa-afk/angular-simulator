@@ -1,5 +1,13 @@
 export enum Color {
-    Red = 'rgb(255, 0, 0)',
-    Green = 'rgb(0, 255, 0)',
-    Blue = 'rgb(0, 0, 255)'
+  Red = 'red',
+  Green = 'green',
+  Blue = 'blue',
+  Yellow = 'yellow',
+  Orange = 'orange',
+  Purple = 'purple',
+  Pink = 'pink',
+  Brown = 'brown',
+  Gray = 'gray',
+  Black = 'black',
+  White = 'white',
 }
