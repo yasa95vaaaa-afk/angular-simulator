@@ -1,0 +1,43 @@
+<app-message></app-message>
+
+<section class="gallery">
+  <div class="container">
+    <p class="subtitle">фото-отчет</p>
+    <h2 class="title">Делимся впечатлениями</h2>
+
+    <div class="gallery__grid">
+      <img src="images/Rectangle 20.png" alt="Фото 1" />
+      <img src="images/Rectangle 21.png" alt="Фото 2" />
+      <img src="images/Rectangle 22.png" alt="Фото 3" />
+      <img src="images/Rectangle 23.png" alt="Фото 4" />
+      <img src="images/Rectangle 24.png" alt="Фото 5" />
+      <img src="images/Rectangle 25.png" alt="Фото 6" />
+    </div>
+
+    <div class="gallery__action">
+      <button class="btn-primary" (click)="testNotification()">Наш pinterest</button>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter__box">
+      <div class="newsletter__info">
+        <p class="subtitle">актуально</p>
+        <h2 class="newsletter__title">Получайте полезные рассылки о путешествиях</h2>
+      </div>
+
+      <div class="newsletter__form-wrapper">
+        <label class="newsletter__label">Введите e-mail адрес</label>
+        <div class="newsletter__controls">
+          <input type="email" placeholder="name@domain.com" class="newsletter__input" />
+          <button class="btn-primary" (click)="testNotification()">Подписаться на новости</button>
+        </div>
+        <p class="newsletter__policy">
+          подписываясь на новости, вы автоматически соглашаетесь с условиями обработки персональных данных и правилами рекламных рассылок
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

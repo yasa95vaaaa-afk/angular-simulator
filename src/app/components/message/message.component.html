@@ -1,0 +1,7 @@
+<div class="messages-container">
+  @for (msg of messageService.messages; track $index) {
+    <div class="message" [class]="msg.type">
+      {{ msg.text }}
+    </div>
+  }
+</div>
